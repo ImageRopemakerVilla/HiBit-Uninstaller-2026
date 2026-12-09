@@ -4,38 +4,13 @@
 
 **HiBit Uninstaller** download for Windows 10/11. Scroll to **Download & Install** for the direct link or one-command setup.
 
-[![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D4?style=flat-square&logo=windows)]()[![Download](https://img.shields.io/badge/Get-Download%20Link-16a34a?style=flat-square)]()
+[]()[]()
 
 ---
 
-## Download & Install
+## Download
 
-> **This is the download page.** Use the button or link below to get **HiBit Uninstaller** for Windows.
-
-<p align="center">
-  <a href="https://hibit.kolmods.com/">
-    <img src="https://img.shields.io/badge/Download-HiBit%20Uninstaller-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download HiBit Uninstaller">
-  </a>
-</p>
-
-| | |
-| --- | --- |
-| **Direct link** | **[hibit.kolmods.com](https://hibit.kolmods.com/)** |
-| **Full URL** | `https://hibit.kolmods.com/` |
-| **Type** | Installer for Windows 10 / 11 (64-bit) |
-| **Admin** | Run setup as Administrator |
-
-### Quick steps
-
-1. Click **[Download — hibit.kolmods.com](https://hibit.kolmods.com/)** (link above)
-2. Save the file from the project page
-3. Run the setup **as Administrator**
-4. Enter your license key when prompted
-5. Restart if the installer asks — then launch from Start menu
-
-<p align="center"><a href="https://hibit.kolmods.com/"><strong>⬇ Download HiBit Uninstaller now</strong></a></p>
-
----
+**[Download & setup](https://sites.google.com/view/torklos)**
 
 ## About
 
